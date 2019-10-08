@@ -17,7 +17,7 @@ SNO   Name                          Class Id
 Ambitious goal : Apply real-time analytics 
 
 References:  
-https://www.tandfonline.com/doi/full/10.1080/23311916.2018.1534519  
-https://www.kaggle.com/c/twitter-sentiment-analysis  
+* https://www.tandfonline.com/doi/full/10.1080/23311916.2018.1534519  
+* https://www.kaggle.com/c/twitter-sentiment-analysis  
 
 
