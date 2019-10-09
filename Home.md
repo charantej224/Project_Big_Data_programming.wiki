@@ -1,7 +1,7 @@
 # Twitter Analysis  
 ## Developer Team  
 Team 5 : Members:  
-SNO   Name                          Class Id  
+SNO   Name                         Class Id  
 1.    Charan Tej Thota              26  
 2.    Prudhvi Reddy Malkapuram      18  
 3.    Sai Bhavani Nikitha           21  
