@@ -7,7 +7,7 @@ SNO   Name                          Class Id
 3.    Sai Bhavani Nikitha           21  
 
 ## Goals and Objectives:
-Based on highest trending category, analyze the opinions of people and detect fake news. 
+Based on highest trending category, analyze the opinions of people and detect fake news on twitter.
 ### Motivation 
 Social media especially twitter is always a hot topic as we deal with it everyday it is an obvious choice for us to choose this as a topic. We apply different machine learning techniques involving classification and regression which again interests us.
 
