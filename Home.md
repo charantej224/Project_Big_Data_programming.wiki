@@ -17,6 +17,7 @@ Twitter is a social media platform where millions of people express their opinio
 
 ### Objectives 
 To learn and apply the machine learning techniques and determine the best model that gives highest accuracy.
+To perform sentiment analysis using Apache Hive and Pig.
  
 ### Features  
 1. Trending category at that point of time.  
