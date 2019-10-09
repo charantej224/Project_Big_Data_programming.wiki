@@ -8,7 +8,8 @@ SNO   Name                          Class Id
 
 ## Goals and Objectives:
 Based on highest trending category, analyze the opinions of people and detect fake news. 
-### Motivation  
+### Motivation 
+Twitter is a social media platform where millions of people express their opinions and different topics keep trending on daily basis which sometimes are good and sometimes lead to chaos. The opinions of people and their sentiments are always interesting and also it is required to detect the fake news in order to avoid any damage. 
 ### Significance  
 ### Objectives  
 ### Features  
