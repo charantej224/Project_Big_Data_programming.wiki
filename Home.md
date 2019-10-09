@@ -1,4 +1,4 @@
-# Twitter Analysis  
+# Twitter Analysis Including Fake tweet Detection & People Sentiments
 ## Developer Team  
 Team 5 : Members:  
 
