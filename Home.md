@@ -12,7 +12,7 @@ Based on highest trending category, analyze the opinions of people and detect fa
 Social media especially twitter is always a hot topic as we deal with it everyday it is an obvious choice for us to choose this as a topic. We apply different machine learning techniques involving classification and regression which again interests us.
 
 ### Significance 
-Twitter is a social media platform where millions of people express their opinions and different topics keep trending on daily basis which sometimes are good and sometimes lead to chaos. The opinions of people and their sentiments are always interesting and also it is required to detect the fake news in order to avoid any damage and loss. 
+Twitter is a social media platform where millions of people express their opinions and different topics keep trending on daily basis which sometimes are good and sometimes lead to chaos. The opinions of people and their sentiments are always important for example by knowing the response on a particular product a company can make improvements. It is required to detect the fake news in order to avoid any damage and loss. 
 
 ### Objectives 
 To learn and apply the machine learning techniques and determine the best model that gives highest accuracy.
