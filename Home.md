@@ -3,8 +3,8 @@
 Team 5 : Members:  
 
 1.    Charan Tej Thota ( Class Id : 26 )  
-2.    Prudhvi Reddy Malkapuram ( Class Id : 26 )   
-3.    Sai Bhavani Nikitha  ( Class Id : 26 )  
+2.    Prudhvi Reddy Malkapuram ( Class Id : 18 )   
+3.    Sai Bhavani Nikitha  ( Class Id : 21 )  
 
 ## Goals and Objectives:
 Based on highest trending category, analyze the opinions of people and detect fake news on twitter.
