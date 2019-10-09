@@ -24,7 +24,7 @@ Twitter is a social media platform where millions of people express their opinio
 ### Features  
 1. Trending category of the data collected from specific time.
 2. People Sentiments on the highly trending category collected from specific time.
-3. Fake tweet detection with dataset used in above.
+3. Fake tweet detection with dataset used in above.  
 Ambitious goal : Apply real-time analytics (to stream and anlayse at the same time)
 
 References:  
