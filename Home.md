@@ -1,10 +1,10 @@
 # Twitter Analysis  
 ## Developer Team  
 Team 5 : Members:  
-SNO   Name                         Class Id  
-1.    Charan Tej Thota              26  
-2.    Prudhvi Reddy Malkapuram      18  
-3.    Sai Bhavani Nikitha           21  
+
+1.    Charan Tej Thota ( Class Id : 26 )  
+2.    Prudhvi Reddy Malkapuram ( Class Id : 26 )   
+3.    Sai Bhavani Nikitha  ( Class Id : 26 )  
 
 ## Goals and Objectives:
 Based on highest trending category, analyze the opinions of people and detect fake news on twitter.
