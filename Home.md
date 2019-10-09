@@ -13,7 +13,10 @@ Social media especially twitter is always a hot topic as we deal with it everyda
 
 ### Significance 
 Twitter is a social media platform where millions of people express their opinions and different topics keep trending on daily basis which sometimes are good and sometimes lead to chaos. The opinions of people and their sentiments are always interesting and also it is required to detect the fake news in order to avoid any damage and loss. 
-### Objectives  
+
+### Objectives 
+To learn and apply the machine learning techniques and determine the best model that gives highest accuracy.
+ 
 ### Features  
 1. Trending category at that point of time.  
 2. People Sentiments on the highly trending category  
