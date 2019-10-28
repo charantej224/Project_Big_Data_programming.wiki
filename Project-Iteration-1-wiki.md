@@ -50,7 +50,7 @@ MapReduce helps to execute task at the distributed process and hence processing 
 
 MapReduce program is composed of two steps 
 
-1.**Mapping **
+1.**Mapping**
 
 At this step, mapper would map the whole sentence into sentiment analysis module whereby analysis is carried to understand the sentiment of the statement. 
 
