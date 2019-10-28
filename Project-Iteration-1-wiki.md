@@ -43,7 +43,8 @@ Scope of this iteration 1 limits to the static sentiment analysis, each of the w
 
 **Map Reduce Framework:**
 
-    A java based Map Reduce framework has been employed to perform the analysis required for the sentiment analysis. 
+    
+A java based Map Reduce framework has been employed to perform the analysis required for the sentiment analysis. 
 
 MapReduce helps to execute task at the distributed process and hence processing makes it faster and then works around huge amount of data. 
 
