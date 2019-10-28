@@ -9,11 +9,17 @@ In this project we are doing sentiment analysis on twitter data. For this we wan
 **Design**
 
 To implement this we are using the following Frameworks in our project.
+
 1.Python
+
 2.Stream API
+
 3.Tweepy
+
 4.Java
+
 5.Hadoop HDFS
+
 6.Mapreduce
 	
 The design for our project implementation is we first use python, Tweepy and Stream  API to Collect the tweets for this we had collected all the tweets on the topic of “Trump impeachment”, “Politics” and then we Load the data into Hadoop HDFS and analyse if a tweet is either positive or negative.
