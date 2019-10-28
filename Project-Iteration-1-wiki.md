@@ -43,11 +43,13 @@ Scope of this iteration 1 limits to the static sentiment analysis, each of the w
 
 **Map Reduce Framework:**
 
-    A java based Map Reduce framework has been employed to perform the analysis required for the sentiment analysis. MapReduce helps to execute task at the distributed process and hence processing makes it faster and then works around huge amount of data. 
+    A java based Map Reduce framework has been employed to perform the analysis required for the sentiment analysis. 
+
+MapReduce helps to execute task at the distributed process and hence processing makes it faster and then works around huge amount of data. 
 
 MapReduce program is composed of two steps 
 
-1.Mapping 
+1.**Mapping **
 
 At this step, mapper would map the whole sentence into sentiment analysis module whereby analysis is carried to understand the sentiment of the statement. 
 
@@ -55,7 +57,7 @@ At this step, mapper would map the whole sentence into sentiment analysis module
 
 At this step, reducer would reduce the similar tweets and sum-up the total to get the aggregate results. 
 
-**Distributed Cache:**
+3.**Distributed Cache:**
 
 Distributed Cache is about taking reference from hadoop file system. We can also consider this from local file system. Reference should be placed in HDFS system in distributed cache. In our case, we have 2500 type of words which would have graded category as neutral, negative, positive, highly negative & highly positive.
 
