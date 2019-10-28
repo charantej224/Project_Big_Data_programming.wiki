@@ -6,7 +6,7 @@
 
 In this project we are doing sentiment analysis on twitter data. For this we want to not only implement sentiment analysis on the tweets but also our goal is to detect fake tweets on the twitter data and also be able to do the detection on live tweets.
 
-**Design **
+**Design**
 
 To implement this we are using the following Frameworks in our project.
 1.Python
@@ -19,7 +19,7 @@ To implement this we are using the following Frameworks in our project.
 The design for our project implementation is we first use python, Tweepy and Stream  API to Collect the tweets for this we had collected all the tweets on the topic of “Trump impeachment”, “Politics” and then we Load the data into Hadoop HDFS and analyse if a tweet is either positive or negative.
 
 
-**Implementation **
+**Implementation** 
 	
 The following are the phases that take place in the implementation of our project. 
 
