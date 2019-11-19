@@ -41,27 +41,27 @@ Map Reduce from increment1 has been used with little modifications to change the
 ![](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/misc/Screenshot%20from%202019-11-18%2014-09-54.png)
 ![](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/misc/Screenshot%20from%202019-11-18%2014-10-08.png)  
 
-**Model Build**
+**Model Build**  
 After the map reduce run, a subset of the data is taken to run the flow. We are being limited by the GPU capability of the machine which would then help to build this model.
 ![](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/misc/Screenshot%20from%202019-11-18%2014-13-15.png)  
 We have used deep learning model with three layered neural network to train the data with epochs of 20.
 
 ### Fake News Detector
-**Training data**
+**Training data**  
 The training data for the fake news has been taken from the dataflair site, where an amazon s3 hosts the file for the reference data. This model has been used to train the system. 
-We have TFIDF pattern to extract vectors from the sentences and then used part of the data to train the system. The accuracy has been noted at 94%.
-
-**Model Build**
+We have TFIDF pattern to extract vectors from the sentences and then used part of the data to train the system. The accuracy has been noted at 94%. 
+  
+**Model Build**  
  We have used Passive Aggressive Classifier, to build the model. This model helps to get adjust the model when there is any mis classified example. 
 ![](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/misc/Screenshot%20from%202019-11-18%2014-18-39.png)  
 
 ### Live Streaming Analytics:
 	Live streaming is enabled as a rest endpoint for streaming and generating the analytics for the app. When a rest endpoint is fired, a thread would be spawned to stream twitter for the amount of time given by the rest endpoint and then generate the response accordingly. The streamed text from the twitter would be fed to sentiment analysis and fake new detector model and then identifies which one falls into which category. The final report is generated with the name provided in the rest endpoint. 
-
-**Request:**
+  
+**Request:**  
 Request has been used to stream based on the time in the app and the final output would be stored with the file name mentioned in the request.
- 
-**Response:**
+  
+**Response:**  
 As the response involves generating a report, this streamed request is handled by spawning new thread which will take care of the streaming process followed by the writing report.  The streamed text at real time would be fed to sentiment model and then fake news detection models which then performs the reports for the model and generates the final report onto disk in the form of a file. 
 
 
