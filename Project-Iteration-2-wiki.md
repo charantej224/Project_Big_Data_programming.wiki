@@ -92,10 +92,11 @@ Neural networks with scikit python API is used to understand sentiment analysis.
 Postman testing tool for testing the rest endpoints. 
  
 ## Preliminary Results
-
+  
 ## Project Management
 * Increment 1 (Marked in Green)
 * Increment 2 (Marked in Blue)
+
 **Implementation status report**
 * Work completed:
 * Data Extraction
@@ -114,6 +115,7 @@ Postman testing tool for testing the rest endpoints.
 Sentiment analysis has been completed in this increment by using scikit library with python. Main components in sentiment analysis included Data extraction, Model building, prediction. 
  
 ### Responsibility (Task, Person)
+
 **Sentiment Analysis**
 * Data Streaming & Extraction - Prudhvi, Charan
 * Feature extraction - Nikitha, Charan
@@ -169,7 +171,7 @@ Sentiment analysis has been completed in this increment by using scikit library 
 
 ## Work to be completed
 ### Description
-**Analytics **
+**Analytics**
 * Loading map reduce resultant data to see how much tweets were supportive, negative and neutral.
 * Analyse loading times of the HIVE and processing times of each query.
 
@@ -178,7 +180,7 @@ Sentiment analysis has been completed in this increment by using scikit library 
 * Present betterment techniques applied (e,g, spark vs tweepy)
 
 ### Responsibility (Task, Person)
-**Analytics **
+**Analytics**
 * Loading map reduce resultant data to see how much tweets were supportive, negative and neutral. - Charan, Prudhvi
 * Analyse loading times of the HIVE and processing times of each query. - Charan , Nikitha
 **Report**
