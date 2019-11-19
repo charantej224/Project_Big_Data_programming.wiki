@@ -29,6 +29,8 @@ This attempt has seen an delay in streaming the tweets and they are returned usi
 **Attempt2: Streaming with Tweepy**
 Using Tweepy has enabled us using the streaming real time processing, where we have dealt, sentiment analysis and fake new detection probability within the system. 
 
+![](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/misc/Screenshot%20from%202019-11-18%2013-43-18.png)  
+
 ### Sentiment Analysis
 **Training data**
 	Training data for sentiment analysis with respect to Sentiment analysis has been a challenge as we found none of them really suitable for the scenario. So there was a need to extract features and label them within our ability. 
@@ -36,10 +38,12 @@ Using Tweepy has enabled us using the streaming real time processing, where we h
 The streamed data using tweepy has been cleaned for any non printable characters, also junk data or no data streaming has been cleaned from the initial data set. 
 
 Map Reduce from increment1 has been used with little modifications to change the way we can label the data, we have used a reference of words around 2.5K which helped to identify the intensity of the words. Such words in combination has been finally mapped with a score. This score can be from positive to negative or zero depending on the type of statement written. 
+![](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/misc/Screenshot%20from%202019-11-18%2014-09-54.png)
+![](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/misc/Screenshot%20from%202019-11-18%2014-10-08.png)  
 
 **Model Build**
 After the map reduce run, a subset of the data is taken to run the flow. We are being limited by the GPU capability of the machine which would then help to build this model.
-
+![](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/misc/Screenshot%20from%202019-11-18%2014-13-15.png)  
 We have used deep learning model with three layered neural network to train the data with epochs of 20.
 
 ### Fake News Detector
@@ -49,6 +53,7 @@ We have TFIDF pattern to extract vectors from the sentences and then used part o
 
 **Model Build**
  We have used Passive Aggressive Classifier, to build the model. This model helps to get adjust the model when there is any mis classified example. 
+![](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/misc/Screenshot%20from%202019-11-18%2014-18-39.png)  
 
 ### Live Streaming Analytics:
 	Live streaming is enabled as a rest endpoint for streaming and generating the analytics for the app. When a rest endpoint is fired, a thread would be spawned to stream twitter for the amount of time given by the rest endpoint and then generate the response accordingly. The streamed text from the twitter would be fed to sentiment analysis and fake new detector model and then identifies which one falls into which category. The final report is generated with the name provided in the rest endpoint. 
@@ -70,16 +75,17 @@ Three end points has been streamed to provide accurate response for the server.
 
 
 ### Security Enhanced
-	In the first iteration, we have read the keys from the configuration without any protection. As we understand any solution that has been provided on an industrial scale has to be secured with using base64 encoded format. This based 64 encoded version of the string has been saved in the configurations for reading purposes. 
-
+In the first iteration, we have read the keys from the configuration without any protection. As we understand any solution that has been provided on an industrial scale has to be secured with using base64 encoded format. This based 64 encoded version of the string has been saved in the configurations for reading purposes.   
+![](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/misc/Screenshot%20from%202019-11-18%2013-40-06.png)
 
 ## Analysis
 
 A run of sample tests have been performed to observe the performance to be inline with the training set.
 Performance analysed for Modes:
 Sentiment Analysis Accuracy : 95.34
+![](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/misc/Screenshot%20from%202019-11-18%2015-29-33.png)  
 Fake new Detection : Accuracy: 93.05%
-
+![](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/misc/Screenshot%20from%202019-11-18%2015-29-26.png)  
 ## Implementation
 
 The implementation details are added to detailed features section and the highlights of the design and implementations are added as below. 
