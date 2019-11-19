@@ -119,68 +119,75 @@ Sentiment analysis has been completed in this increment by using scikit library 
 * Feature extraction - Nikitha, Charan
 * Model build - Charan
 * Documentation - Charan, Prudhvi, Nikitha (according to the above sections)
+
 **Real time streaming**
 * Using Spark (Removed later) - Charan, Prudhvi
 * Using Tweepy - Charan, Nikitha
 * Report generation - Charan
 * Documentation - Charan, Prudhvi, Nikitha (according to the above sections)
+
 **Fake news detection**
 * Data Streaming & Extraction - Prudhvi, Charan
 * Feature extraction - Nikitha, Charan
 * Model build - Charan
 * Documentation - Charan, Prudhvi, Nikitha (according to the above sections)
+
 **Performance valuation**
 * Comparison between 100 MB data & 2.5 GB Data - Charan, Nikitha
+
 **Rest endpoints**
 * End points build - Charan, Nikitha
 * Integration with models -  Charan, Prudhvi
 * Documentation  - Nikitha, Prudhvi
 
+### Contributions (members/percentage)
+**Sentiment Analysis**
+* Data Streaming & Extraction - Prudhvi (80%), Charan (20%)
+* Feature extraction - Nikitha (80%), Charan (20%)
+* Model build - Charan (100%)
+* Documentation - Charan 20% , Prudhvi 40%, Nikitha 40% (according to the above sections)
 
-Contributions (members/percentage)
-Sentiment Analysis
-Data Streaming & Extraction - Prudhvi (80%), Charan (20%)
-Feature extraction - Nikitha (80%), Charan (20%)
-Model build - Charan (100%)
-Documentation - Charan 20% , Prudhvi 40%, Nikitha 40% (according to the above sections)
-Real time streaming
-Using Spark (Removed later) - Charan( 40%), Prudhvi (60%)
-Using Tweepy - Charan (40%) , Nikitha (60%)
-Generate statistics of stream - Charan (70%), Prudhvi (15%), Nikitha (15%)
-Documentation - Charan 20% , Prudhvi 40%, Nikitha 40% (according to the above sections)
-Fake news detection
-Data Streaming & Extraction - Charan( 50%), Prudhvi (50%)
-Feature extraction - Charan (50%) , Nikitha (50%)
-Model build - Charan - 100%
-Documentation - Charan 20% , Prudhvi 40%, Nikitha 40% (according to the above sections)
-Performance valuation
-Comparison between 100 MB data & 2.5 GB Data - Charan 50% , Nikitha 50%
-Rest endpoints
-End points build - Charan (70%), Nikitha(30%)
-Integration with models -  Charan (70%), Prudhvi (30%)
-Documentation - Charan 20% , Prudhvi 40%, Nikitha 40% (according to the above sections)
+**Real time streaming**
+* Using Spark (Removed later) - Charan( 40%), Prudhvi (60%)
+* Using Tweepy - Charan (40%) , Nikitha (60%)
+* Generate statistics of stream - Charan (70%), Prudhvi (15%), Nikitha (15%)
+* Documentation - Charan 20% , Prudhvi 40%, Nikitha 40% (according to the above sections)
 
+**Fake news detection**
+* Data Streaming & Extraction - Charan( 50%), Prudhvi (50%)
+* Feature extraction - Charan (50%) , Nikitha (50%)
+* Model build - Charan - 100%
+* Documentation - Charan 20% , Prudhvi 40%, Nikitha 40% (according to the above sections)
 
-Work to be completed
-Description
-Analytics 
-Loading map reduce resultant data to see how much tweets were supportive, negative and neutral.
-Analyse loading times of the HIVE and processing times of each query.
-Report
-Final submission report with generating graph reports to see how performance can be visualized.
-Present betterment techniques applied (e,g, spark vs tweepy)
-Responsibility (Task, Person)
-Analytics 
-Loading map reduce resultant data to see how much tweets were supportive, negative and neutral. - Charan, Prudhvi
-Analyse loading times of the HIVE and processing times of each query. - Charan , Nikitha
-Report
-Final submission report with generating graph reports to see how performance can be visualized. - Nikitha, Prudhvi
-Present betterment techniques applied (e,g, spark vs tweepy) - Charan
-Issues/Concerns
-Issues were reported in the limitations section at was more representable there.
+**Performance valuation**
+* Comparison between 100 MB data & 2.5 GB Data - Charan 50% , Nikitha 50%
 
- 
-References/Bibliography
+**Rest endpoints**
+* End points build - Charan (70%), Nikitha(30%)
+* Integration with models -  Charan (70%), Prudhvi (30%)
+* Documentation - Charan 20% , Prudhvi 40%, Nikitha 40% (according to the above sections)
+
+## Work to be completed
+### Description
+**Analytics **
+* Loading map reduce resultant data to see how much tweets were supportive, negative and neutral.
+* Analyse loading times of the HIVE and processing times of each query.
+
+**Report**
+* Final submission report with generating graph reports to see how performance can be visualized.
+* Present betterment techniques applied (e,g, spark vs tweepy)
+
+### Responsibility (Task, Person)
+**Analytics **
+* Loading map reduce resultant data to see how much tweets were supportive, negative and neutral. - Charan, Prudhvi
+* Analyse loading times of the HIVE and processing times of each query. - Charan , Nikitha
+**Report**
+* Final submission report with generating graph reports to see how performance can be visualized. - Nikitha, Prudhvi
+* Present betterment techniques applied (e,g, spark vs tweepy) - Charan
+**Issues/Concerns**
+* Issues were reported in the limitations section at was more representable there.
+
+## References/Bibliography
 * Increment 1 - https://docs.google.com/document/d/1M8b0C1t_acyihEUsasDQdKr0OvYWFZeTfB8g-wumQ2k/edit
 * https://data-flair.training/blogs/advanced-python-project-detecting-fake-news/
 * https://flask.palletsprojects.com/en/1.1.x/quickstart/
