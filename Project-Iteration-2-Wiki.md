@@ -197,12 +197,12 @@ This attempt has seen an delay in streaming the tweets and they are returned usi
 
 Using Tweepy has enabled us using the streaming real time processing, where we have dealt, sentiment analysis and fake new detection probability within the system. **
 
-**![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_8.png)
+![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_8.png)
 
  
 **Sentiment Analysis**
 
-8. Training data
+i. Training data
 
 Training data for sentiment analysis with respect to Sentiment analysis has been a challenge as we found none of them really suitable for the scenario. So there was a need to extract features and label them within our ability. 
 
