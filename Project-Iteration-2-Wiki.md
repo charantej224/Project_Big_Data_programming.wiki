@@ -202,9 +202,9 @@ Using Tweepy has enabled us using the streaming real time processing, where we h
  
 **Sentiment Analysis**
 
-        8. Training data
+8. Training data
 
-	Training data for sentiment analysis with respect to Sentiment analysis has been a challenge as we found none of them really suitable for the scenario. So there was a need to extract features and label them within our ability. 
+Training data for sentiment analysis with respect to Sentiment analysis has been a challenge as we found none of them really suitable for the scenario. So there was a need to extract features and label them within our ability. 
 
 The streamed data using tweepy has been cleaned for any non printable characters, also junk data or no data streaming has been cleaned from the initial data set. 
 
