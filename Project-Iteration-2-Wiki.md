@@ -298,27 +298,30 @@ Response:
 ****
 **
 
-    * **Streaming API and to generate Report**
-**Request: 
-**A Request is sent to analyse the stream of the data and sentiments and genuineness of tweet. The request do mention the time required to stream the app to generate the twitter feed and analyse for the sentiments and the fake new detection analysis. 
-**
+**Streaming API and to generate Report**
+
+**Request:**
+
+A Request is sent to analyse the stream of the data and sentiments and genuineness of tweet. The request do mention the time required to stream the app to generate the twitter feed and analyse for the sentiments and the fake new detection analysis. 
+
 **![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_26.png)**
 
-Response: 
-**Response would appear as immediately processed and the response would be returned back. Behind the scenes a thread is spawned to complete the analysis related to sentiment and new being fake or real. Once after the streaming is complete after specified amount of time in the request, then report is generated as below. 
+**Response:**
+
+Response would appear as immediately processed and the response would be returned back. Behind the scenes a thread is spawned to complete the analysis related to sentiment and new being fake or real. Once after the streaming is complete after specified amount of time in the request, then report is generated as below. 
 ![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_27.png)
 
 ![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_28.png)
 
-9. **Project Management
-**Increment 1 (Marked in Green)
+9.**Project Management**
+Increment 1 (Marked in Green)
 Increment 2 (Marked in Blue)
 
-    * **Implementation status report**
+**Implementation status report**
 
-        12. **Work completed:**
+10.**Work completed:**
 
-            1. **Description**
+ 1. **Description**
 
                 1. Sentiment analysis has been completed in this increment by using scikit library with python. Main components in sentiment analysis included Data extraction, Model building, prediction. 
 
