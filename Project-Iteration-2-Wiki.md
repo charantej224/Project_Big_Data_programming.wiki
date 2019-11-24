@@ -34,7 +34,7 @@ Lack of heavy computing PC and not having a central big data hadoop cluster, we 
 	
 A python based script further executes on the data collected so far and then runs through the data to retrieve required columns. This is data is further trained by the model to build a positive, negative and neutral based tweets relating to the context of politics. 
 
-     **Flow Diagram:**
+    ** Flow Diagram:**
 
 ![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_0.png)
 
