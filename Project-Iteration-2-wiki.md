@@ -1,9 +1,6 @@
 # Twitter Sentiment Analysis & Fake News Detection
 ### Increment 2
-### Team - 5 (charan, prudhvi, nikitha)
-
-## Preview
-The work presented in this document is an extension of our previous work (Increment 1 - Available in References). The previous work included in analysis of right set of data and architecting the whole solution and further implementing Map reduce to test the features available for building smart models for analysis of fake news detection and sentiment analysis. This phase of the project is heavily involved in implementations of our research performed in earlier increment. The work delivered as part of this increment is further discussed below in details.
+### Team - 5 (charan, prudhvi, nikita)
 
 ## Introduction
 
@@ -17,17 +14,13 @@ The work presented in this document is an extension of our previous work (Increm
     
 Phase 2 (iteration 2) has been implementing changes for understanding sentiment analysis and fake news detection. Given the political context of the use case chosen, we had to create features of our own. Sentiment Analysis and Fake new Detection has been identified as the areas of development in this phase. 
 
-## Dataset
-
-The initial data set used in increment is worth 100 MB which was used for feature extraction and analysis capabilities of the features presented. We wanted to test with huge amounts of data to understand the scalability of the application in the introduction of big data frameworks. This has resulted us in streaming of around 2.5 GB worth data for analysis. 
-The data set can be found below:  
-https://drive.google.com/open?id=1jk505J-mRSIBwCo430Ehs3KvADKgCZ-v  
-
 ## Limitations:
  
 1.Limited by storage of the data files in Github due to restrictions around the amount of files to be used by github.
 2.Only subset of the data has been considered for the training of the smart models, as the laptops we are using are limited by heavy use GPU to run the required capabilities. 
 Lack of heavy computing PC and not having a central big data hadoop cluster, we have to run jobs in negotiated way in coordination of multiple PC’s
+
+
 
 
 
