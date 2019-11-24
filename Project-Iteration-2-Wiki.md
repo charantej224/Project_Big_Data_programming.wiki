@@ -185,14 +185,21 @@ Fake new Detection : Accuracy: 93.05%
 
 7. **Implementation**
 
-    * **Data Extraction
-	**There are two attempts made to collect data via streaming. 
+    **Data Extraction**
+	
+There are two attempts made to collect data via streaming. 
 
-Attempt1: Streaming with Apache SPARK. **
-**This attempt has seen an delay in streaming the tweets and they are returned using a micro batch process over a real time process, which doesn’t suit to get the real time analytics. 
+**Attempt1:** 
 
-Attempt2: Streaming with Tweepy**
-**Using Tweepy has enabled us using the streaming real time processing, where we have dealt, sentiment analysis and fake new detection probability within the system. **
+**Streaming with Apache SPARK.**
+
+This attempt has seen an delay in streaming the tweets and they are returned using a micro batch process over a real time process, which doesn’t suit to get the real time analytics. 
+
+**Attempt2: **
+
+**Streaming with Tweepy**
+
+Using Tweepy has enabled us using the streaming real time processing, where we have dealt, sentiment analysis and fake new detection probability within the system. **
 
 **![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_8.png)
 
