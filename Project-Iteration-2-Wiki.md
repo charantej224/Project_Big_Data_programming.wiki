@@ -164,13 +164,13 @@ Map reduce framework works in two phases, firstly the data is properly mapped ba
 
 ![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_3.png)![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_4.png)![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_5.png)
 
-        iii. **Streaming**
+ iii. **Streaming**
 	
-	Twitter has been streamed initially using spark streaming technique, where there was a real slow down in the streaming which did felt like out of time streaming and then have to conclude using the Tweepy API. Which has collected tweets by implementing a listener in python, This API is further also used to enable real time streaming and real time analytics analysis 
+Twitter has been streamed initially using spark streaming technique, where there was a real slow down in the streaming which did felt like out of time streaming and then have to conclude using the Tweepy API. Which has collected tweets by implementing a listener in python, This API is further also used to enable real time streaming and real time analytics analysis 
 
 
-        iv. **Analytics with HIVE (In Scope for next & final Iteration)**
-	Analytics has to be extracted out of the 2.5 GB data to see how the politics affairs has been rated and accordingly reports to be generated. 
+ iv. **Analytics with HIVE (In Scope for next & final Iteration)**
+Analytics has to be extracted out of the 2.5 GB data to see how the politics affairs has been rated and accordingly reports to be generated. 
 
 A run of sample tests have been performed to observe the performance to be inline with the training set.
 
