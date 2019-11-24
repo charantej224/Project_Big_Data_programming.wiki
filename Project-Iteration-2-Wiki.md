@@ -152,13 +152,13 @@ The data set is used for reference purposes are placed here.
 
     * Data Processing through Hadoop Ecosystem
 
-        4. **Hadoop File System (HDFS)**
+        i. **Hadoop File System (HDFS)**
 	
 	Hadoop File system is used to host the required streamed content of the file, The raw data streamed if further processed for the meaningful features using map reduce. The streamed data with the tweets that looks like below screen are placed in HDFS file system through which the Map reduce works on. The file size of streamed data is about 2.5 GB where its only focussed on the political issue which is leading in current affairs. 
 
 ![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_2.png)
 
-        5.**Map Reduce Process**
+        ii.**Map Reduce Process**
 	
 Map reduce framework works in two phases, firstly the data is properly mapped based on the computations executed post cleaning the data, the data in the second phase do the reduce is used to produce the final data which is mostly ironed out and ready for training and testing purposes.  The process of Map reduce is executed with java. 
 
