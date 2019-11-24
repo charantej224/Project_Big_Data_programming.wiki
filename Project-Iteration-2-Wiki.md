@@ -261,8 +261,9 @@ Three end points has been streamed to provide accurate response for the server.
 
 ![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_16.png)![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_17.png)![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_18.png)![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_19.png)![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_20.png)
 
-    * **Security Enhanced
-	**In the first iteration, we have read the keys from the configuration without any protection. As we understand any solution that has been provided on an industrial scale has to be secured with using base64 encoded format. This based 64 encoded version of the string has been saved in the configurations for reading purposes. 
+**Security Enhanced**
+
+In the first iteration, we have read the keys from the configuration without any protection. As we understand any solution that has been provided on an industrial scale has to be secured with using base64 encoded format. This based 64 encoded version of the string has been saved in the configurations for reading purposes. 
 
 ![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_21.png)**
 **
