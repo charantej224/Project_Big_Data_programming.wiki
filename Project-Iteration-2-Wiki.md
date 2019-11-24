@@ -133,10 +133,6 @@ Training Data : twitter stream data
   </tr>
 </table>
 
-
-
-
-
 **Details of Data:**
 
 The initial data set used in increment is worth 100 MB which was used for feature extraction and analysis capabilities of the features presented. We wanted to test with huge amounts of data to understand the scalability of the application in the introduction of big data frameworks. This has resulted us in streaming of around 2.5 GB worth data for analysis. 
@@ -158,18 +154,18 @@ The data set is used for reference purposes are placed here.
 
 ![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_2.png)
 
-        ii. **Map Reduce Process**
+ii.**Map Reduce Process**
 	
 Map reduce framework works in two phases, firstly the data is properly mapped based on the computations executed post cleaning the data, the data in the second phase do the reduce is used to produce the final data which is mostly ironed out and ready for training and testing purposes.  The process of Map reduce is executed with java. 
 
 ![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_3.png)![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_4.png)![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_5.png)
 
- iii. **Streaming**
+iii.**Streaming**
 	
 Twitter has been streamed initially using spark streaming technique, where there was a real slow down in the streaming which did felt like out of time streaming and then have to conclude using the Tweepy API. Which has collected tweets by implementing a listener in python, This API is further also used to enable real time streaming and real time analytics analysis 
 
 
- iv. **Analytics with HIVE (In Scope for next & final Iteration)**
+iv.**Analytics with HIVE (In Scope for next & final Iteration)**
 
 Analytics has to be extracted out of the 2.5 GB data to see how the politics affairs has been rated and accordingly reports to be generated. 
 
@@ -185,7 +181,7 @@ Fake new Detection : Accuracy: 93.05%
 
 7. **Implementation**
 
-    **Data Extraction**
+   **Data Extraction**
 	
 There are two attempts made to collect data via streaming. 
 
@@ -203,10 +199,8 @@ Using Tweepy has enabled us using the streaming real time processing, where we h
 
 **![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_8.png)
 
-**
-**
-
-    * **Sentiment Analysis**
+ 
+**Sentiment Analysis**
 
         8. Training data
 
