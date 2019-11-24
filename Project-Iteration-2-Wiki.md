@@ -137,7 +137,7 @@ Training Data : twitter stream data
 
 
 
-    * **Details of Data:**
+**Details of Data:**
 
 	The initial data set used in increment is worth 100 MB which was used for feature extraction and analysis capabilities of the features presented. We wanted to test with huge amounts of data to understand the scalability of the application in the introduction of big data frameworks. This has resulted us in streaming of around 2.5 GB worth data for analysis. 
 
