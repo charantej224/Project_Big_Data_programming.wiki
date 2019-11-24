@@ -172,11 +172,9 @@ Map reduce framework works in two phases, firstly the data is properly mapped ba
         iv. **Analytics with HIVE (In Scope for next & final Iteration)**
 	Analytics has to be extracted out of the 2.5 GB data to see how the politics affairs has been rated and accordingly reports to be generated. 
 
-A run of sample tests have been performed to observe the performance to be inline with the training set.**
-**
+A run of sample tests have been performed to observe the performance to be inline with the training set.
 
-**Performance analysed for Modes:
-**
+**Performance analysed for Modes:**
 
 Sentiment Analysis Accuracy : 95.34
 ![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_6.png)
