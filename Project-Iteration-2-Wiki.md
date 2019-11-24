@@ -270,22 +270,26 @@ In the first iteration, we have read the keys from the configuration without any
 
 8. **Results:**
 
-    * **Sentiment Analysis with Rest Endpoint:
-**
-**Request: 
-**A Request to analyse sentiment can be sent in the format below, the model with analyse option is hosted in the port 5000 in local host for the testing. 
-**
+**Sentiment Analysis with Rest Endpoint:**
+
+**Request:** 
+
+A Request to analyse sentiment can be sent in the format below, the model with analyse option is hosted in the port 5000 in local host for the testing. 
+
 **![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_22.png)**
 
-Response: 
-**The response sent to the server is analysed further and then identified as positive response after feeding it to the model. 
-**
+**Response: **
+
+The response sent to the server is analysed further and then identified as positive response after feeding it to the model. 
+
 **![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_23.png)
 
-    * **Fake new detection with Rest Endpoint:**
-**Request: 
-**A Request to analyse genuinity of the text, it has been tested with one the message that’s already sent to the app and it has resulted in proving to be real. 
-**
+**Fake new detection with Rest Endpoint:**
+
+**Request:**
+
+A Request to analyse genuinity of the text, it has been tested with one the message that’s already sent to the app and it has resulted in proving to be real. 
+
 **![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_24.png)**
 
 Response: 
