@@ -25,9 +25,9 @@ Phase 2 (iteration 2) has been implementing changes for understanding sentiment 
 
 Lack of heavy computing PC and not having a central big data hadoop cluster, we have to run jobs in negotiated way in coordination of multiple PC’s
 
-4. ## Model Design:
+4. **Model Design:**
 
-    ## Details of Flow:
+     **Details of Flow:**
 
 
 	The process starts from the twitter developer API which streams the twitter data source. The data then retrieved by using a python script using API tweepy. At this time of this data collection, some amounts of the data would be cleaned for the junk spaces and the non-printable characters.  The data collected would then be written to HDFS file system. A set of Map Reduce jobs would be executed in the HDFS to statically analyse the data streamed from the twitter and then rate them a score of how positive/negative and neutral the tweet. 
