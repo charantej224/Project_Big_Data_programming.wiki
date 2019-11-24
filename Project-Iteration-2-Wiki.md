@@ -246,8 +246,9 @@ Request has been used to stream based on the time in the app and the final outpu
 **As the response involves generating a report, this streamed request is handled by spawning new thread which will take care of the streaming process followed by the writing report.  The streamed text at real time would be fed to sentiment model and then fake news detection models which then performs the reports for the model and generates the final report onto disk in the form of a file. 
 ![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_13.png)
 
-    * **Rest Enabled Server:
-	**These models have been tagged with rest server using a light weight rest server framework of flask. The model has been loaded and kept hot and ready, it would be possible to make it predictable with rest request response.
+**Rest Enabled Server:**
+
+These models have been tagged with rest server using a light weight rest server framework of flask. The model has been loaded and kept hot and ready, it would be possible to make it predictable with rest request response.
 
 Three end points has been streamed to provide accurate response for the server.
 
