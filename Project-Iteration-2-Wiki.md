@@ -10,8 +10,7 @@ Internet has revolutionized many businesses, sectors for the past few years. It 
 
 This big data is hugely contributed by social media platforms like facebook, twitter, instagram and several others, where people express opinions and such information could be shared across world within few clicks and reads. In natural inclination towards the growth of data and opinions, it also open up scope for manipulation of content shared for personal and professional purposes. Our idea has been challenging this area of issues with two phases. The first phase heavily involved understanding sentiment of the people of a specific trending people in a nutshell also called **sentiment analysis**. Secondly, the sentiments shared or the news shared are also required to be genuine which brings us another challenge is **fake news detection**. 
 
-2. **Background
-**
+2. **Background**
 
 The work presented in this document is an extension of our previous work (Increment 1 - Available in References). The previous work included in analysis of right set of data and architecting the whole solution and further implementing Map reduce to test the features available for building smart models for analysis of fake news detection and sentiment analysis. This phase of the project is heavily involved in implementations of our research performed in earlier increment. The work delivered as part of this increment is further discussed below in details.
 	
