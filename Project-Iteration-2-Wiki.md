@@ -170,6 +170,7 @@ Twitter has been streamed initially using spark streaming technique, where there
 
 
  iv. **Analytics with HIVE (In Scope for next & final Iteration)**
+
 Analytics has to be extracted out of the 2.5 GB data to see how the politics affairs has been rated and accordingly reports to be generated. 
 
 A run of sample tests have been performed to observe the performance to be inline with the training set.
