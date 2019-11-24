@@ -52,7 +52,7 @@ A python based script further executes on the data collected so far and then run
 
   **Design of Data:**
 
-	Below are the schema details of the tables. Twitter data has been designed in a way some details related to profile are also collected. The scope of this analysis is limited to tweet in the twitter. The analysis of the type of the author based on the details collected from twitter is not in the scope of this project. 
+Below are the schema details of the tables. Twitter data has been designed in a way some details related to profile are also collected. The scope of this analysis is limited to tweet in the twitter. The analysis of the type of the author based on the details collected from twitter is not in the scope of this project. 
 
 Reference Data: **[AFINN.tx**t](https://github.com/charantej224/Project_Big_Data_programming/blob/master/dataset/AFINN.txt)
 
