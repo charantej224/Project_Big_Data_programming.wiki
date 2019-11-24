@@ -158,7 +158,7 @@ The data set is used for reference purposes are placed here.
 
 ![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_2.png)
 
-        5. **Map Reduce Process**
+        5.**Map Reduce Process**
 	
 Map reduce framework works in two phases, firstly the data is properly mapped based on the computations executed post cleaning the data, the data in the second phase do the reduce is used to produce the final data which is mostly ironed out and ready for training and testing purposes.  The process of Map reduce is executed with java. 
 
