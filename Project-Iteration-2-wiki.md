@@ -5,7 +5,7 @@
 ## Preview
 The work presented in this document is an extension of our previous work (Increment 1 - Available in References). The previous work included in analysis of right set of data and architecting the whole solution and further implementing Map reduce to test the features available for building smart models for analysis of fake news detection and sentiment analysis. This phase of the project is heavily involved in implementations of our research performed in earlier increment. The work delivered as part of this increment is further discussed below in details.
 
-**Introduction**
+## Introduction
 
 Internet has revolutionized many businesses, sectors for the past few years. It has been observed around 80% of data that’s collected by intelligent systems are from last 3-4 years. In observation of such huge hike in the data inflow, there exists also a need to safely capture the data with low cost and process them for a meaningful information. In the real world sense, a typical historic sales data could help us estimate the predictable growth and the factors around it. Inorder to perform such analysis with lost cost hardware and faster processing methods, one fundamental traditional frame work has been hadoop. Its has been successful echo system for big data management. 
  
