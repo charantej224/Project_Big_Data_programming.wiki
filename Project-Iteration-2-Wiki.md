@@ -321,7 +321,7 @@ Increment 2 (Marked in Blue)
 
 10.**Work completed:**
 
- 1. **Description**
+ 1.**Description**
 
                 1. Sentiment analysis has been completed in this increment by using scikit library with python. Main components in sentiment analysis included Data extraction, Model building, prediction. 
 
@@ -469,7 +469,7 @@ Increment 2 (Marked in Blue)
 
                 27. Issues were reported in the limitations section at was more representable there.
 
-10. **References/Bibliography**
+10.**References/Bibliography**
 
     * Increment 1 - [https://docs.google.com/document/d/1M8b0C1t_acyihEUsasDQdKr0OvYWFZeTfB8g-wumQ2k/edit](https://docs.google.com/document/d/1M8b0C1t_acyihEUsasDQdKr0OvYWFZeTfB8g-wumQ2k/edit)
 
