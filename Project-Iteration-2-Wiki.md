@@ -218,15 +218,17 @@ We have used deep learning model with three layered neural network to train the 
 
 ![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_10.png)
 
-    * **Fake News Detector**
+**Fake News Detector**
 
-        10. **Training data
-**The training data for the fake news has been taken from the dataflair site, where an amazon s3 hosts the file for the reference data. This model has been used to train the system. 
+i. **Training data**
+
+The training data for the fake news has been taken from the dataflair site, where an amazon s3 hosts the file for the reference data. This model has been used to train the system. 
 
 We have TFIDF pattern to extract vectors from the sentences and then used part of the data to train the system. The accuracy has been noted at 94%.
 
-        11. **Model Build
-** We have used Passive Aggressive Classifier, to build the model. This model helps to get adjust the model when there is any mis classified example. **
+ii. **Model Build** 
+
+We have used Passive Aggressive Classifier, to build the model. This model helps to get adjust the model when there is any mis classified example. **
 **![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_11.png)
 
     * **Live Streaming Analytics:
