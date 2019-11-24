@@ -211,8 +211,8 @@ The streamed data using tweepy has been cleaned for any non printable characters
 Map Reduce from increment1 has been used with little modifications to change the way we can label the data, we have used a reference of words around 2.5K which helped to identify the intensity of the words. Such words in combination has been finally mapped with a score. This score can be from positive to negative or zero depending on the type of statement written. 
 ![image alt text](https://github.com/charantej224/Project_Big_Data_programming/blob/master/images/Increment%202%20Wiki/image_9.png)
 
-        9. Model Build**
-**After the map reduce run, a subset of the data is taken to run the flow. We are being limited by the GPU capability of the machine which would then help to build this model.
+ii.**Model Build**
+After the map reduce run, a subset of the data is taken to run the flow. We are being limited by the GPU capability of the machine which would then help to build this model.
 
 We have used deep learning model with three layered neural network to train the data with epochs of 20.
 
