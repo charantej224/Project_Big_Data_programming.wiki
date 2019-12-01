@@ -26,14 +26,12 @@ Phase 2 (iteration 2) has been implementing changes for understanding sentiment 
 
 4. **Model Design:**
 
-    * **Details of Flow:**
-
-
-	The process starts from the twitter developer API which streams the twitter data source. The data then retrieved by using a python script using API tweepy. At this time of this data collection, some amounts of the data would be cleaned for the junk spaces and the non-printable characters.  The data collected would then be written to HDFS file system. A set of Map Reduce jobs would be executed in the HDFS to statically analyse the data streamed from the twitter and then rate them a score of how positive/negative and neutral the tweet. 
+   **Details of Flow:**
+The process starts from the twitter developer API which streams the twitter data source. The data then retrieved by using a python script using API tweepy. At this time of this data collection, some amounts of the data would be cleaned for the junk spaces and the non-printable characters.  The data collected would then be written to HDFS file system. A set of Map Reduce jobs would be executed in the HDFS to statically analyse the data streamed from the twitter and then rate them a score of how positive/negative and neutral the tweet. 
 	
 A python based script further executes on the data collected so far and then runs through the data to retrieve required columns. This is data is further trained by the model to build a positive, negative and neutral based tweets relating to the context of politics. 
 
-    * **Flow Diagram:**
+    **Flow Diagram:**
 
 ![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_0.png)
 
@@ -49,7 +47,7 @@ A python based script further executes on the data collected so far and then run
 
 5. **Dataset**
 
-    * **Design of Data:**
+    **Design of Data:**
 
 	Below are the schema details of the tables. Twitter data has been designed in a way some details related to profile are also collected. The scope of this analysis is limited to tweet in the twitter. The analysis of the type of the author based on the details collected from twitter is not in the scope of this project. 
 
@@ -135,7 +133,7 @@ Training Data : twitter stream data
 
 
 
-    * **Details of Data:**
+   **Details of Data:**
 The initial data set used in increment is worth 100 MB which was used for feature extraction and analysis capabilities of the features presented. We wanted to test with huge amounts of data to understand the scalability of the application in the introduction of big data frameworks. This has resulted us in streaming of around 2.5 GB worth data for analysis.
 
 **The data set can be found below:**
@@ -206,7 +204,7 @@ Fake new Detection : Accuracy: 93.05%
 
 7. **Implementation**
 
-    * **Data Extraction**
+    **Data Extraction**
 There are two attempts made to collect data via streaming. 
 
 **Attempt1:** Streaming with Apache SPARK.
@@ -218,7 +216,7 @@ Using Tweepy has enabled us using the streaming real time processing, where we h
 ![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_10.png)**
 
 
-    * **Sentiment Analysis**
+**Sentiment Analysis**
 
         9. Training data
 
@@ -244,7 +242,7 @@ We have used deep learning model with three layered neural network to train the 
 
 ![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_13.png)
 
-    * **Fake News Detector**
+   **Fake News Detector**
 
         12. **Training data**
 The training data for the fake news has been taken from the dataflair site, where an amazon s3 hosts the file for the reference data. This model has been used to train the system. 
@@ -256,7 +254,7 @@ We have used Passive Aggressive Classifier, to build the model. This model helps
 
 ![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_14.png)
 
-    * **Live Streaming Analytics:**
+ **Live Streaming Analytics:**
 	Live streaming is enabled as a rest endpoint for streaming and generating the analytics for the app. When a rest endpoint is fired, a thread would be spawned to stream twitter for the amount of time given by the rest endpoint and then generate the response accordingly. The streamed text from the twitter would be fed to sentiment analysis and fake new detector model and then identifies which one falls into which category. The final report is generated with the name provided in the rest endpoint. 
 
 
@@ -272,7 +270,7 @@ Request has been used to stream based on the time in the app and the final outpu
 As the response involves generating a report, this streamed request is handled by spawning new thread which will take care of the streaming process followed by the writing report.  The streamed text at real time would be fed to sentiment model and then fake news detection models which then performs the reports for the model and generates the final report onto disk in the form of a file. 
 ![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_16.png)
 
-    * **Rest Enabled Server:**
+  **Rest Enabled Server:**
 
 	These models have been tagged with rest server using a light weight rest server framework of flask. The model has been loaded and kept hot and ready, it would be possible to make it predictable with rest request response.
 
@@ -287,7 +285,7 @@ Three end points has been streamed to provide accurate response for the server.
 
 ![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_19.png)![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_20.png)![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_21.png)![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_22.png)![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_23.png)
 
-    * **Security Enhanced**
+    **Security Enhanced**
 	In the first iteration, we have read the keys from the configuration without any protection. As we understand any solution that has been provided on an industrial scale has to be secured with using base64 encoded format. This based 64 encoded version of the string has been saved in the configurations for reading purposes. 
 
 ![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_24.png)
@@ -295,7 +293,7 @@ Three end points has been streamed to provide accurate response for the server.
 
 8. **Results:**
 
-    * **Sentiment Analysis with Rest Endpoint:**
+  **Sentiment Analysis with Rest Endpoint:**
 **Request: 
 **A Request to analyse sentiment can be sent in the format below, the model with analyse option is hosted in the port 5000 in local host for the testing.**
 **![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_25.png)**
@@ -304,7 +302,7 @@ Response:
 **The response sent to the server is analysed further and then identified as positive response after feeding it to the model.**
 ![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_26.png)
 
-    * **Fake new detection with Rest Endpoint:
+ **Fake new detection with Rest Endpoint:
 
 **Request: **
 A Request to analyse genuinity of the text, it has been tested with one the message that’s already sent to the app and it has resulted in proving to be real. 
@@ -315,7 +313,7 @@ A Request to analyse genuinity of the text, it has been tested with one the mess
 The response sent to the client after analyzing the fake new detection scenario and then came out as the message being real deal and not faked by the user.
 ![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_28.png)**
 
-    * **Streaming API and to generate Report**
+  **Streaming API and to generate Report**
 
 **Request: **
 A Request is sent to analyse the stream of the data and sentiments and genuineness of tweet. The request do mention the time required to stream the app to generate the twitter feed and analyse for the sentiments and the fake new detection analysis. 
@@ -332,7 +330,7 @@ Response:
 
 9. **Project Management** 
 
-    * **Implementation status report**
+   **Implementation status report**
 
         14. **Work completed:**
 
