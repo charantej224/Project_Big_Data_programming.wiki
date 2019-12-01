@@ -48,7 +48,6 @@ A python based script further executes on the data collected so far and then run
 5. **Dataset**
 
     **Design of Data:**
-
 	Below are the schema details of the tables. Twitter data has been designed in a way some details related to profile are also collected. The scope of this analysis is limited to tweet in the twitter. The analysis of the type of the author based on the details collected from twitter is not in the scope of this project. 
 
 Reference Data: **[AFINN.txt]**(https://github.com/charantej224/Project_Big_Data_programming/blob/master/dataset/AFINN.txt)
@@ -159,7 +158,6 @@ The data set is used for reference purposes are placed here.
 ![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_3.png)![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_4.png)![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_5.png)
 
         6. **Streaming**
-	
 	Twitter has been streamed initially using spark streaming technique, where there was a real slow down in the streaming which did felt like out of time streaming and then have to conclude using the Tweepy API. Which has collected tweets by implementing a listener in python, This API is further also used to enable real time streaming and real time analytics analysis 
 
 
@@ -219,7 +217,6 @@ Using Tweepy has enabled us using the streaming real time processing, where we h
 **Sentiment Analysis**
 
         9. Training data
-
 	Training data for sentiment analysis with respect to Sentiment analysis has been a challenge as we found none of them really suitable for the scenario. So there was a need to extract features and label them within our ability. 
 
 
@@ -243,7 +240,6 @@ We have used deep learning model with three layered neural network to train the 
 ![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_13.png)
 
    **Fake News Detector**
-
         12. **Training data**
 The training data for the fake news has been taken from the dataflair site, where an amazon s3 hosts the file for the reference data. This model has been used to train the system. 
 
@@ -259,19 +255,16 @@ We have used Passive Aggressive Classifier, to build the model. This model helps
 
 
 **Request:**
-
 Request has been used to stream based on the time in the app and the final output would be stored with the file name mentioned in the request.
 
 ![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_15.png)
 
 
 **Response:**
-
 As the response involves generating a report, this streamed request is handled by spawning new thread which will take care of the streaming process followed by the writing report.  The streamed text at real time would be fed to sentiment model and then fake news detection models which then performs the reports for the model and generates the final report onto disk in the form of a file. 
 ![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_16.png)
 
   **Rest Enabled Server:**
-
 	These models have been tagged with rest server using a light weight rest server framework of flask. The model has been loaded and kept hot and ready, it would be possible to make it predictable with rest request response.
 
 Three end points has been streamed to provide accurate response for the server.
@@ -292,7 +285,6 @@ Three end points has been streamed to provide accurate response for the server.
 
 
 8. **Results:**
-
   **Sentiment Analysis with Rest Endpoint:**
 **Request: 
 **A Request to analyse sentiment can be sent in the format below, the model with analyse option is hosted in the port 5000 in local host for the testing.**
@@ -322,14 +314,12 @@ A Request is sent to analyse the stream of the data and sentiments and genuinene
 
 
 Response: 
-
 **Response would appear as immediately processed and the response would be returned back. Behind the scenes a thread is spawned to complete the analysis related to sentiment and new being fake or real. Once after the streaming is complete after specified amount of time in the request, then report is generated as below. 
 ![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_30.png)
 
 ![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_31.png)
 
 9. **Project Management** 
-
    **Implementation status report**
 
         14. **Work completed:**
