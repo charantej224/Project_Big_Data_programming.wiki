@@ -173,8 +173,7 @@ The data set is used for reference purposes are placed here.
 
 ![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_6.png)
 
-        8. **Analytics with HIVE
-**
+        8. **Analytics with HIVE**
 	Analytics has to be extracted out of the 2.5 GB data to see how the politics affairs has been rated and accordingly reports to be generated. 
 
 Overall Analysis of the tweets :
@@ -197,13 +196,11 @@ Overall Analysis of the tweets :
 
 			
 
-			![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_7.png)
+![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_7.png)
 
-A run of sample tests have been performed to observe the performance to be inline with the training set.**
-**
+A run of sample tests have been performed to observe the performance to be inline with the training set.
 
-**Performance analysed for Modes:
-**
+**Performance analysed for Modes:**
 
 Sentiment Analysis Accuracy : 95.34
 ![image alt text](https://github.com/prudhvireddym/Big-Data-Programming/blob/master/ICPs/Project/image_8.png)
