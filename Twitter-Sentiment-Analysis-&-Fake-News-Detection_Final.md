@@ -143,8 +143,7 @@ The data set is used for reference purposes are placed here.
 [https://github.com/charantej224/Project_Big_Data_programming/tree/master/dataset](https://github.com/charantej224/Project_Big_Data_programming/tree/master/dataset)
 
 6. **Analysis of Data Set**
-
-    * Data Processing through Hadoop Ecosystem
+     Data Processing through Hadoop Ecosystem
 
         4. **Hadoop File System (HDFS)**
 	
@@ -159,7 +158,6 @@ The data set is used for reference purposes are placed here.
 
         6. **Streaming**
 	Twitter has been streamed initially using spark streaming technique, where there was a real slow down in the streaming which did felt like out of time streaming and then have to conclude using the Tweepy API. Which has collected tweets by implementing a listener in python, This API is further also used to enable real time streaming and real time analytics analysis 
-
 
         7. **Data Loading Performance of Big Data Tools**
 
